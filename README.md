@@ -6,7 +6,15 @@ Official task: [DiCo-NLI](https://inigolopezgazpio.net/SemEval-2027-Task-2-DiCo-
 
 Original dataset source: [Official training and development data](https://github.com/ilopezgazpio/SemEval-2027-Task-X-DiCo-NLI/tree/main/final_data).
 
-Clone the repository:
+## Notebooks
+
+- [Data exploration](notebooks/01_eda.ipynb)
+- [TF-IDF baseline](notebooks/02_baseline.ipynb)
+- [Frozen DeBERTa](notebooks/03_frozen_deberta.ipynb)
+- [Attention LoRA](notebooks/04_lora_attention.ipynb) adapts DeBERTa’s attention projections.
+- [Attention and MLP LoRA](notebooks/05_lora_attention_mlp.ipynb) also adapts both existing feed-forward projections in each layer.
+
+## Clone the repository
 
 ```bash
 git clone https://github.com/omarmzaghloul/semeval-2027-dico-nli.git

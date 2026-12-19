@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoints
+checkpoints/
+checkpoint-*/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+pytorch_model*.bin
+
+# Environment secrets
+.env
+.env.*
